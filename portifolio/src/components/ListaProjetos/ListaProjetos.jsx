@@ -26,6 +26,19 @@ function ListaProjetos({ projetos }) {
   return (
     <>
       <div className="cartao painel-filtros">
+        <div className="campo-busca">
+          <label htmlFor="busca">buscar pelo nome</label>
+          <div className="campo-busca__caixa">
+            <Icone nome="busca" />
+            <input
+              id="busca"
+              type="search"
+              placeholder="ex.: lista"
+              value={busca}
+              onChange={(evento) => setBusca(evento.target.value)}
+            />
+          </div>
+        </div>
         
  
         <FiltroTecnologias
@@ -41,7 +54,7 @@ function ListaProjetos({ projetos }) {
         </span>
       </p>
  
-       {filtrados.length === 0 ? (
+      {filtrados.length === 0 ? (
         <div className="vazio">
           <p className="vazio__titulo">Nenhum projeto encontrado</p>
           <p>Tente outra palavra ou outra tecnologia.</p>
@@ -57,10 +70,11 @@ function ListaProjetos({ projetos }) {
               titulo={projeto.titulo}
               descricao={projeto.descricao}
               tecnologias={projeto.tecnologias}
+              repositorio={projeto.repositorio}
             />
           ))}
         </div>
-      )} 
+      )}
     </>
   )
 }

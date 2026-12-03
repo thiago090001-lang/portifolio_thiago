@@ -15,15 +15,14 @@
 //              o `color` do elemento que o contém. Exemplos:
 //                • ícone do botão primário  → .botao--primario { color }
 //                • seta do acordeão         → .acordeao__botao .icone { color }
-//                • coração curtido          → .curtir--ativo (color) e o
-//                                             preenchimento em .curtir--ativo .icone { fill }
+//                • joaninha curtida        → .curtir--ativo e suas partes
 //
 // ONDE CADA ÍCONE É USADO (componente e aula em que aparece)
 //   sol, lua   → BotaoTema (aula 36)
 //   menu, fechar → Header (aula 30)
 //   seta       → Hero (aula 29), CardProjeto e Home (aula 32)
 //   topo       → BotaoTopo (aula 34)
-//   coracao    → CardProjeto (aula 30)
+//   joaninha   → CardProjeto (aula 30)
 //   chevron    → ItemFormacao (aula 30)
 //   alerta     → CampoFormulario e Contato (aula 33), MensagemErro (aula 35)
 //   check      → Contato (aula 33)
@@ -53,10 +52,19 @@ const desenhos = {
   // SETA PARA CIMA: dentro do botão redondo BotaoTopo (aula 34), que leva de volta ao
   //   início da página.
   topo: <path d="M12 19V5M5 12l7-7 7 7" />,
-  // CORAÇÃO: botão curtir do CardProjeto (aula 30). Quando curtido, a classe .curtir--
-  //   ativo .icone pinta o coração por dentro (fill).
-  coracao: (
-    <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z" />
+  // JOANINHA: botão de curtida do CardProjeto (aula 30).
+  joaninha: (
+    <>
+      <path className="curtir__asa curtir__asa--esquerda" d="M12 8.5c-4-2.6-8.2.2-8.2 5.3 0 3.8 3.3 6.8 8.2 8.1z" />
+      <path className="curtir__asa curtir__asa--direita" d="M12 8.5c4-2.6 8.2.2 8.2 5.3 0 3.8-3.3 6.8-8.2 8.1z" />
+      <circle className="curtir__pinta" cx="8" cy="13" r="1.1" />
+      <circle className="curtir__pinta" cx="16" cy="13" r="1.1" />
+      <circle className="curtir__pinta" cx="8.5" cy="17" r="1" />
+      <circle className="curtir__pinta" cx="15.5" cy="17" r="1" />
+      <path className="curtir__separacao" d="M12 9v12" />
+      <circle className="curtir__cabeca" cx="12" cy="6.5" r="2.3" />
+      <path className="curtir__antena" d="M10.5 4.8 9.5 3.5M13.5 4.8l1-1.3" />
+    </>
   ),
   // SETINHA PARA BAIXO: botão de cada item da Formacao (ItemFormacao, aula 30). O CSS
   //   gira 180° quando o item abre.

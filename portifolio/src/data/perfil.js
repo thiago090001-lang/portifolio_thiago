@@ -25,7 +25,7 @@ export const perfil = {
       curso: 'Ensino médio',
       local: 'Escola estadual · 2024',
       descricao:
-        'Onde comecei a me interessar por tecnologia, nas aulas de informática.',
+        'Um dos meus primeiros contatos com a tecnologia aconteceu no CETEP, em Cruz das Almas, Bahia. Foi nesse espaço que tive a oportunidade de conhecer melhor o mundo tecnológico, desenvolver novas habilidades e despertar ainda mais meu interesse pela área. Essa experiência foi muito importante para o início da minha trajetória e contribuiu para ampliar meus conhecimentos.',
     },
   ],
 }
