@@ -22,7 +22,7 @@ export const perfil = {
     },
     {
       id: 3,
-      curso: 'Ensino médio ',
+      curso: 'Ensino médio',
       local: 'Escola estadual · 2024',
       descricao:
         'Um dos meus primeiros contatos com a tecnologia aconteceu no CETEP, em Cruz das Almas, Bahia. Foi nesse espaço que tive a oportunidade de conhecer melhor o mundo tecnológico, desenvolver novas habilidades e despertar ainda mais meu interesse pela área. Essa experiência foi muito importante para o início da minha trajetória e contribuiu para ampliar meus conhecimentos.',
